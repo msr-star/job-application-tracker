@@ -34,7 +34,7 @@ A MERN stack web application that helps users organize and track their job appli
 - Visual Studio Code
 - Frigga Code0
 
- Project Structure
+## Project Structure
 
 ```text
 job-tracker/
@@ -49,20 +49,22 @@ job-tracker/
 │   ├── models/
 │   ├── routes/
 │   └── server.js
+├── screenshots/
+│   └── dashboard.png
 ├── .gitignore
 └── README.md
 ```
 
- Installation and Setup
+## Installation and Setup
 
- 1. Clone the repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/msr-star/job-application-tracker.git
 cd job-application-tracker
 ```
 
- 2. Setup the backend
+### 2. Setup the backend
 
 ```bash
 cd server
@@ -82,7 +84,7 @@ Start the backend:
 npm run dev
 ```
 
- 3. Setup the frontend
+### 3. Setup the frontend
 
 Open another terminal:
 
@@ -96,7 +98,7 @@ Open the local URL displayed by Vite, usually:
 
 `http://localhost:5173`
 
- API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -105,7 +107,7 @@ Open the local URL displayed by Vite, usually:
 | PUT | `/api/applications/:id` | Update application |
 | DELETE | `/api/applications/:id` | Delete application |
 
- Testing
+## Testing
 
 The following workflows were manually tested:
 
@@ -117,16 +119,20 @@ The following workflows were manually tested:
 - Filtering by application status.
 - Checking required-field validation.
 
- Known Limitations
+## Application Screenshot
+
+![Job Application Tracker Dashboard](screenshots/dashboard.png)
+
+## Known Limitations
 
 - Authentication and user-specific access control are not implemented.
 - The application currently uses a single shared application collection.
 
- AI-Assisted Development
+## AI-Assisted Development
 
 Frigga Code0 was used during development to review code and identify potential issues. Its suggestions were independently checked and documented.
 
- Author
+## Author
 
 M SAI SRI ROHIT
 
